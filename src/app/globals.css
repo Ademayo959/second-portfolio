@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme inline {
+  --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-signature: var(--font-signature);
+
+  --color-ink: #0e0e16;
+  --color-night: #0c0e15;
+  --color-muted: #6b6b73;
+  --color-soft: #f7f7f7;
+  --color-pill: #f5f5f5;
+
+  --color-tint-purple: #f3f1fe;
+  --color-tint-blue: #e0f1ff;
+  --color-tint-orange: #fff1e1;
+  --color-tint-green: #e3feef;
+
+  --animate-marquee: marquee var(--marquee-duration, 40s) linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+}
+
+/* Soft fade on the left/right edges of scrolling rows */
+.fade-x {
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 8%,
+    #000 92%,
+    transparent 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
