@@ -58,7 +58,7 @@ import {
   SiPwa,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
-import { LuHand, LuLaptop, LuPackage, LuSailboat, LuTrendingUp, LuVote } from "react-icons/lu";
+import { LuLaptop, LuPackage, LuSailboat, LuTrendingUp, LuVote } from "react-icons/lu";
 
 export type Tech = { name: string; icon: IconType; color: string };
 
@@ -91,7 +91,7 @@ export const profile = {
   logo: "/images/logo.jpg",
   // TODO: the design says "Assalamu Alaikum". Change to any greeting you like.
   greeting: "Hey there, welcome",
-  greetingIcon: LuHand,
+  greetingEmoji: "👋",
   badge: "AI-Assisted Builder",
   tagline: "Building tools students **actually use**",
   taglineIcon: LuLaptop,

@@ -18,8 +18,10 @@ export const metadata: Metadata = {
   title: "Olúwàmâyõwá Adeleye | Software Engineer & Builder",
   description:
     "Portfolio of Olúwàmâyõwá Adeleye Charles, a software engineering student at FUTA building VoteLive, Reekol, futaEVENTS and Cascade.js.",
-  metadataBase: new URL("https://mayowa.tech"),
-  icons: { icon: "/images/logo.jpg" },
+  // Link previews (WhatsApp, X, LinkedIn) need absolute image URLs on the
+  // domain the site is served from. Set SITE_URL in Vercel if you add a
+  // custom domain like https://www.mayowa.tech.
+  metadataBase: new URL(process.env.SITE_URL ?? "https://second-portfolio-ashy.vercel.app"),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

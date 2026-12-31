@@ -13,7 +13,7 @@ export default function Hero() {
     >
       <div className="flex flex-col items-center px-5 text-center">
         <p className="flex items-center gap-2 text-[17px] text-muted max-sm:text-[15px]">
-          <profile.greetingIcon size={18} className="text-ink" aria-hidden="true" />
+          <span aria-hidden="true">{profile.greetingEmoji}</span>
           {profile.greeting}
         </p>
 
