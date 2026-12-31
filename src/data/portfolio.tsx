@@ -58,6 +58,7 @@ import {
   SiPwa,
 } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
+import { LuHand, LuLaptop, LuPackage, LuSailboat, LuTrendingUp, LuVote } from "react-icons/lu";
 
 export type Tech = { name: string; icon: IconType; color: string };
 
@@ -85,15 +86,15 @@ const tech = {
 /* ------------------------------------------------------------------ */
 
 export const profile = {
-  firstName: "Mayowa",
-  fullName: "Oluwamayowa Adeleye Charles",
+  firstName: "Olúwàmâyõwá",
+  fullName: "Olúwàmâyõwá Adeleye Charles",
   logo: "/images/logo.jpg",
   // TODO: the design says "Assalamu Alaikum". Change to any greeting you like.
   greeting: "Hey there, welcome",
-  greetingEmoji: "👋",
+  greetingIcon: LuHand,
   badge: "AI-Assisted Builder",
   tagline: "Building tools students **actually use**",
-  taglineEmoji: "💻",
+  taglineIcon: LuLaptop,
   email: "ademayo234@gmail.com",
   whatsapp:
     "https://wa.me/2347039889722?text=Hey%20Mayowa%2C%20I%20found%20your%20portfolio.",
@@ -142,7 +143,7 @@ export const experienceFilters = [
 export type ExperienceFilter = (typeof experienceFilters)[number];
 
 export type Experience = {
-  logo: { src?: string; text: string; color?: string };
+  logo: { src?: string; icon?: IconType; text: string; color?: string };
   role: string;
   company: string;
   location: string;
@@ -212,7 +213,7 @@ export const experiences: Experience[] = [
     link: "https://futaevents.vercel.app",
   },
   {
-    logo: { text: "⛵ Sailor", color: "#0b1f3a" },
+    logo: { icon: LuSailboat, text: "Sailor", color: "#0b1f3a" },
     role: "Creator & Maintainer",
     company: "Sailor (Open Source)",
     location: "GitHub",
@@ -424,24 +425,24 @@ export const beyond = {
     ],
     awardsLabel: "Milestones",
     awards: [
-      { text: "VoteLive · Department's first online election", emoji: "🗳️" },
-      { text: "Build-in-public post · 24.6k views on X", emoji: "📈" },
-      { text: "Cascade.js · Published on npm", emoji: "📦" },
+      { text: "VoteLive · Department's first online election", icon: LuVote },
+      { text: "Build-in-public post · 24.6k views on X", icon: LuTrendingUp },
+      { text: "Cascade.js · Published on npm", icon: LuPackage },
     ],
   },
   gallery: [
-    { src: "/images/mirror-selfie.jpg", alt: "Mayowa" },
-    { src: "/images/arms-spread.jpg", alt: "Mayowa at the waterfront" },
+    { src: "/images/mirror-selfie.jpg", alt: "Olúwàmâyõwá" },
+    { src: "/images/arms-spread.jpg", alt: "Olúwàmâyõwá at the waterfront" },
     { src: "/images/steve.jpg", alt: "Steve Jobs" },
     { src: "/images/jesus.jpg", alt: "Jesus" },
-    { src: "/images/portrait-square.jpg", alt: "Mayowa" },
+    { src: "/images/portrait-square.jpg", alt: "Olúwàmâyõwá" },
     { src: "/images/mark.jpg", alt: "Mark Zuckerberg" },
     { src: "/projects/grainsbank.jpg", alt: "Grainsbank" },
     { src: "/images/vusi.jpg", alt: "Vusi Thembekwayo" },
     { src: "/projects/cascade.jpg", alt: "Cascade.js" },
     { src: "/images/robert.jpg", alt: "Robert Herjavec" },
-    { src: "/images/beside-statue.jpg", alt: "Mayowa beside a statue" },
-    { src: "/images/portrait-2.jpg", alt: "Mayowa" },
+    { src: "/images/beside-statue.jpg", alt: "Olúwàmâyõwá beside a statue" },
+    { src: "/images/portrait-2.jpg", alt: "Olúwàmâyõwá" },
   ],
   side: {
     title: "Side Quest: Data Structures & Algorithms",
@@ -490,6 +491,6 @@ export const footer = {
   heading: "Good ideas. Bad ideas. All welcome.",
   subheading: "Send them all. We'll shape it together.",
   madeWith: "Made with curiosity, care & coffee.",
-  copyright: "2026 Mayowa. All rights reserved.",
-  signature: "Mayowa",
+  copyright: "2026 Olúwàmâyõwá. All rights reserved.",
+  signature: "Olúwàmâyõwá",
 };

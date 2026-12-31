@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await getPublishedPostBySlug(slug);
   if (!post) return { title: "Post not found" };
   return {
-    title: `${post.title} | Mayowa's Blog`,
+    title: `${post.title} | Olúwàmâyõwá's Blog`,
     description: post.excerpt || undefined,
     openGraph: post.coverImage ? { images: [post.coverImage] } : undefined,
   };

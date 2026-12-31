@@ -14,6 +14,7 @@ import {
   FaQuoteLeft,
   FaXmark,
 } from "react-icons/fa6";
+import { LuArrowLeft } from "react-icons/lu";
 import { savePost, type FormState } from "@/app/admin/actions";
 import Markdown from "@/components/blog/Markdown";
 import { slugify } from "@/lib/slug";
@@ -146,8 +147,8 @@ export default function PostEditor({ post }: { post?: Post }) {
 
       <div className="flex items-center justify-between gap-4 max-sm:flex-col max-sm:items-start">
         <div>
-          <Link href="/admin" className="text-sm text-muted hover:text-ink">
-            ← All posts
+          <Link href="/admin" className="flex items-center gap-1.5 text-sm text-muted hover:text-ink">
+            <LuArrowLeft size={14} /> All posts
           </Link>
           <h1 className="mt-1 text-[30px] font-bold tracking-[-0.03em] text-ink max-sm:text-[26px]">
             {post ? "Edit post" : "New post"}

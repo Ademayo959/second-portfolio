@@ -7,7 +7,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import { getPublishedPosts, readTime } from "@/lib/posts";
 
 export const metadata: Metadata = {
-  title: "Blog | Oluwamayowa Adeleye",
+  title: "Blog | Olúwàmâyõwá Adeleye",
   description: "Ideas, insights, and lessons worth sharing.",
 };
 

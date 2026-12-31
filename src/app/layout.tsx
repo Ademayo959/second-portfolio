@@ -15,9 +15,9 @@ const signature = Mrs_Saint_Delafield({
 });
 
 export const metadata: Metadata = {
-  title: "Oluwamayowa Adeleye | Software Engineer & Builder",
+  title: "Olúwàmâyõwá Adeleye | Software Engineer & Builder",
   description:
-    "Portfolio of Oluwamayowa Adeleye Charles, a software engineering student at FUTA building VoteLive, Reekol, futaEVENTS and Cascade.js.",
+    "Portfolio of Olúwàmâyõwá Adeleye Charles, a software engineering student at FUTA building VoteLive, Reekol, futaEVENTS and Cascade.js.",
   metadataBase: new URL("https://mayowa.tech"),
   icons: { icon: "/images/logo.jpg" },
 };

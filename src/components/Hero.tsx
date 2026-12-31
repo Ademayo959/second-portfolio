@@ -13,11 +13,11 @@ export default function Hero() {
     >
       <div className="flex flex-col items-center px-5 text-center">
         <p className="flex items-center gap-2 text-[17px] text-muted max-sm:text-[15px]">
-          <span aria-hidden="true">{profile.greetingEmoji}</span>
+          <profile.greetingIcon size={18} className="text-ink" aria-hidden="true" />
           {profile.greeting}
         </p>
 
-        <h1 className="mt-3 text-[120px] leading-[1.02] font-bold tracking-[-0.045em] text-ink max-lg:text-[100px] max-md:text-[76px] max-sm:text-[54px]">
+        <h1 className="mt-3 text-[120px] leading-[1.02] font-bold tracking-[-0.045em] text-ink max-lg:text-[100px] max-md:text-[76px] max-sm:text-[46px]">
           I&apos;m {profile.firstName}
         </h1>
 
@@ -36,7 +36,7 @@ export default function Hero() {
 
         <p className="mt-6 text-[17px] text-muted max-sm:text-[15px]">
           <RichText text={profile.tagline} strongClassName="font-medium text-ink" />{" "}
-          <span aria-hidden="true">{profile.taglineEmoji}</span>
+          <profile.taglineIcon size={17} className="-mt-0.5 inline text-ink" aria-hidden="true" />
         </p>
 
         <a

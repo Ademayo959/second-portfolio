@@ -6,6 +6,7 @@ import RichText from "../ui/RichText";
 function Logo({ logo }: { logo: Experience["logo"] }) {
   return (
     <div className="flex h-10 items-center gap-2.5">
+      {logo.icon && <logo.icon size={26} style={{ color: logo.color }} aria-hidden="true" />}
       {logo.src && (
         <Image
           src={logo.src}

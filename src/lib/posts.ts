@@ -58,7 +58,7 @@ export function readTime(content: string) {
 export async function getPublishedPosts(limit = 100): Promise<Post[]> {
   "use cache";
   cacheTag(POSTS_TAG);
-  cacheLife("hours");
+  cacheLife("minutes");
   if (!isDbConfigured()) return [];
   try {
     const rows = await query<Row>(
@@ -76,7 +76,7 @@ export async function getPublishedPosts(limit = 100): Promise<Post[]> {
 export async function getPublishedPostBySlug(slug: string): Promise<Post | null> {
   "use cache";
   cacheTag(POSTS_TAG);
-  cacheLife("hours");
+  cacheLife("minutes");
   if (!isDbConfigured()) return null;
   const rows = await query<Row>(
     `SELECT * FROM posts WHERE slug = $1 AND published = true LIMIT 1`,

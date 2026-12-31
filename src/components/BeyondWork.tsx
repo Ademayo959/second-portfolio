@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { FaBolt, FaTrophy } from "react-icons/fa6";
+import { LuArrowUpRight } from "react-icons/lu";
 import { beyond } from "@/data/portfolio";
 import Container from "./ui/Container";
 import RichText from "./ui/RichText";
@@ -49,8 +50,8 @@ export default function BeyondWork() {
                   key={a.text}
                   className="flex items-center gap-3 border-b border-black/[0.06] py-3.5 text-base text-ink last:border-b-0 max-sm:text-[15px]"
                 >
+                  <a.icon size={16} className="shrink-0 text-ink" aria-hidden="true" />
                   {a.text}
-                  <span aria-hidden="true">{a.emoji}</span>
                 </li>
               ))}
             </ul>
@@ -107,7 +108,8 @@ export default function BeyondWork() {
                       rel="noreferrer"
                       className="inline-flex h-9 items-center rounded-full bg-tint-orange px-3.5 text-[13px] font-medium"
                     >
-                      {item.link.label} ↗
+                      {item.link.label}
+                      <LuArrowUpRight size={13} className="ml-1" />
                     </a>
                   )}
                 </li>
