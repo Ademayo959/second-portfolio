@@ -252,15 +252,15 @@ export const education: {
 }[] = [
   // TODO: replace with your primary/secondary school details.
   {
-    school: "Your Secondary School, City",
+    school: "Nifmat High School, Ikorodu",
     degree: "WAEC (Science)",
-    date: "Passing Year · 20XX",
-    initials: "SS",
+    date: "Passing Year · 2024",
+    initials: "SS3",
   },
   {
     school: "Federal University of Technology, Akure",
     degree: "B.Tech Software Engineering",
-    date: "300 Level · Class of 2029",
+    date: "300 Level · Class of 2028",
     initials: "FUTA",
   },
   {
@@ -483,6 +483,7 @@ export const marqueeWords = [
   "Flow State",
   "Learning Every Day",
   "Building in Public",
+  "MOTION!!!",
 ];
 
 export const footer = {
